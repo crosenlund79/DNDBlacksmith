@@ -111,7 +111,7 @@ jobs:
           path: |
             build/EmberAndAsh-Setup.exe
             build/EmberAndAsh-Windows-portable.zip
-          retention-days: 90
+          retention-days: 3
 
   verify-windows:
     name: Install & launch on Windows
